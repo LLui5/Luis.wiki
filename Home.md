@@ -15,8 +15,12 @@ Tecla “G” = Obtener un numero
 
 
 # Objetivo
-Cuando el jugador se encuentra sobre un número, deberá de apretar la tecla G para obtener un número y ponerlo sobre la mesa. Si la operación resulta correcta, obtendrán un punto.
+Cuando el jugador se encuentra sobre un número, deberá de apretar la tecla G para obtener un número y ponerlo sobre la mesa de forma automatica.
+
+Si la operación resulta correcta, obtendrán un punto.
+
 Cuando el contador de tiempo llegue a cero, todos sus puntos llegaran a cero.
+
 Los puntos son acumulables entre todos los jugadores juntos.
 
 # Instalación
