@@ -27,7 +27,7 @@ Los puntos son acumulables entre todos los jugadores juntos.
 Para instalar, solo descomprimir el archivo zip y ejecutar primero RunServer para que se cree el juego.
 Seguido cada jugador que quiera entrar, deberá de ejecutar RunPlayer
 
-# Pantallas![](http://s2.subirimagenes.com/imagen/previo/thump_9582119showscreen.png)
+# Pantallas![](https://raw.githubusercontent.com/LLui5/Luis/40426b52d274fcce92a3bb72ed2d11a7f943b21a/App/Files/ShowScreen.png)
 
 Parte Superior Izquierda (38): Tiempo Restante
 
