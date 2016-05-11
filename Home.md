@@ -21,8 +21,11 @@ Seguido cada jugador que quiera entrar, deberá de ejecutar RunPlayer
 # Pantallas![](http://s2.subirimagenes.com/imagen/previo/thump_9582119showscreen.png)
 
 Parte Superior Izquierda (38): Tiempo Restante
+
 Parte Superior Derecha (1): Puntos Acumulados
+
 Centro (7+4+11): Operación que se tiene que realizar
+
 Personajes: Son los jugadores que están jugando actualmente en el juego
 
 # Referencias
