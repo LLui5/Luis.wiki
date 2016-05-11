@@ -4,10 +4,15 @@ Un día Luis Eduardo, un niño de 1ro de Primaria necesitaba estudiar Matemátic
 
 # Controles
 Tecla “Z” = Mover Izquierda
+
 Tecla “C” = Mover Derecha
+
 Tecla “X” = Mover Abajo
+
 Tecla “S” = Mover Arriba
+
 Tecla “G” = Obtener un numero
+
 
 # Objetivo
 Cuando el jugador se encuentra sobre un número, deberá de apretar la tecla G para obtener un número y ponerlo sobre la mesa. Si la operación resulta correcta, obtendrán un punto.
@@ -18,7 +23,7 @@ Los puntos son acumulables entre todos los jugadores juntos.
 Para instalar, solo descomprimir el archivo zip y ejecutar primero RunServer para que se cree el juego.
 Seguido cada jugador que quiera entrar, deberá de ejecutar RunPlayer
 
-# Pantallas![](http://s2.subirimagenes.com/imagen/previo/thump_9582119showscreen.png)
+# Pantallas![]
 
 Parte Superior Izquierda (38): Tiempo Restante
 
@@ -27,6 +32,8 @@ Parte Superior Derecha (1): Puntos Acumulados
 Centro (7+4+11): Operación que se tiene que realizar
 
 Personajes: Son los jugadores que están jugando actualmente en el juego
+
+(http://s2.subirimagenes.com/imagen/previo/thump_9582119showscreen.png)
 
 # Referencias
 Libro de Matemáticas PrimariPrimer Grado
