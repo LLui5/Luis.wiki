@@ -23,7 +23,7 @@ Los puntos son acumulables entre todos los jugadores juntos.
 Para instalar, solo descomprimir el archivo zip y ejecutar primero RunServer para que se cree el juego.
 Seguido cada jugador que quiera entrar, deberá de ejecutar RunPlayer
 
-# Pantallas![]
+# Pantallas![](http://s2.subirimagenes.com/imagen/previo/thump_9582119showscreen.png)
 
 Parte Superior Izquierda (38): Tiempo Restante
 
@@ -32,8 +32,6 @@ Parte Superior Derecha (1): Puntos Acumulados
 Centro (7+4+11): Operación que se tiene que realizar
 
 Personajes: Son los jugadores que están jugando actualmente en el juego
-
-(http://s2.subirimagenes.com/imagen/previo/thump_9582119showscreen.png)
 
 # Referencias
 Libro de Matemáticas PrimariPrimer Grado
